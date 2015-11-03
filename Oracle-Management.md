@@ -1,4 +1,4 @@
-##1. increase process/memeotry
+##1. increase process/memory
 ```
 alter system set processes=2000 scope = spfile;
 alter system set memory_max_target=5g scope=spfile;
